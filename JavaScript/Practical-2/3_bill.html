@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let unit=300;
+        let bill=0;
+
+        if(unit>=0 && unit<=100){
+            bill =unit*1;
+        }
+        else if(unit <= 200)
+        {
+            bill=(100*1) + (unit-100) *2;
+        }
+        else if(unit <=300)
+        {
+            bill=(100*1)+(100*2)+(unit-200)*3;
+        }
+        else if(unit>300)
+        {
+            bill =(100*1) +(100*2)+(100*3)+(unit-300)*4;
+        }
+        else{
+            document.write("Invalid Units");
+        }
+
+         if (unit >= 0) {
+            document.write("Total Units = " + unit + "<br>" +
+                "Electricity Bill = Rs. " + bill);
+                
+        }
+    </script>
+</body>
+</html>
