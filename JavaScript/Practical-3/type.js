@@ -11,7 +11,6 @@ function add() {
     id.push(4);
     empname.push("vaibhavi");
     salary.push(300000);
-    console.log("Add Employee:" + add);
 }
 function remove() {
     empname.splice(1, 1);
