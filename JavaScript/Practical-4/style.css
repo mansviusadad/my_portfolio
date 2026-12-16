@@ -1,0 +1,52 @@
+
+body {
+    background-color: rgba(15, 91, 95, 0.36);
+    text-align: center;
+    padding: 15px;
+}
+
+.card {
+    max-width: 500px;
+    background-color: white;
+    margin: 30px auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.card img {
+    border-radius: 10px;
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: darkslategray;
+    color: white;
+}
+
+@media (max-width: 576px) {
+    .card {
+        padding: 12px;
+    }
+
+    .card img {
+        height: 250px;
+    }
+
+    button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
